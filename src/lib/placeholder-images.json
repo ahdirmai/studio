@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "character-avatar",
+      "description": "Pixel art character avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1763888647741-bbce5622ab01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGl4ZWwlMjBhcnQlMjBjaGFyYWN0ZXJ8ZW58MHx8fHwxNzcwNjgzNzI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pixel art character"
+    },
+    {
+      "id": "npc-quest-giver",
+      "description": "Pixel art of an old wizard quest giver",
+      "imageUrl": "https://picsum.photos/seed/npc1/80/80",
+      "imageHint": "pixel art wizard"
+    },
+    {
+      "id": "item-sword",
+      "description": "Pixel art sword",
+      "imageUrl": "https://picsum.photos/seed/item1/64/64",
+      "imageHint": "pixel art sword"
+    },
+    {
+      "id": "item-shield",
+      "description": "Pixel art shield",
+      "imageUrl": "https://images.unsplash.com/photo-1644007497105-8d0ae9ec9754?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwaXhlbCUyMGFydCUyMHNoaWVsZHxlbnwwfHx8fDE3NzA2ODM3MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pixel art shield"
+    },
+    {
+      "id": "item-armor",
+      "description": "Pixel art armor",
+      "imageUrl": "https://picsum.photos/seed/item3/64/64",
+      "imageHint": "pixel art armor"
+    },
+    {
+      "id": "hero-background",
+      "description": "A beautiful fantasy world in pixel art",
+      "imageUrl": "https://images.unsplash.com/photo-1646001943936-f1edc87d4ac5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmYW50YXN5JTIwd29ybGQlMjBwaXhlbGFydHxlbnwwfHx8fDE3NzA2ODM3MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy world pixelart"
+    },
+    {
+      "id": "map-tile-grass",
+      "description": "Pixel art grass tile for the game map",
+      "imageUrl": "https://picsum.photos/seed/tile1/50/50",
+      "imageHint": "pixel art grass"
+    },
+    {
+      "id": "map-tile-tree",
+      "description": "Pixel art tree tile for the game map",
+      "imageUrl": "https://images.unsplash.com/photo-1767472982872-f58787a051df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGl4ZWwlMjBhcnQlMjB0cmVlfGVufDB8fHx8MTc3MDY4MzcyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pixel art tree"
+    },
+    {
+      "id": "user-avatar",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1646061550931-74b78e83863c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwaXhlbCUyMGFydCUyMGZhY2V8ZW58MHx8fHwxNzcwNjgzNzI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pixel art face"
+    }
+  ]
 }
